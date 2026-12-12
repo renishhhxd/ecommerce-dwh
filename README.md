@@ -72,6 +72,8 @@ erDiagram
 - **Reviews:** duplicate review rows removed in silver. The latest review per order is used in gold.
 - **Payments:** kept in their own fact table, so item revenue is never duplicated by joining payments to items.
 - **Reconciliation:** every fact table is checked against silver (row counts and money totals). See `sql/databricks/06_quality_checks.sql`, where every check must return PASS.
+- **Partial months:** The source has almost no orders in Sep 2016, Dec 2016 and Sep 2018, and none in Nov 2016. Trend analysis should use Jan 2017 to Aug 2018.
+- **Undefined payments:** 3 payments have type `not_defined` with a value of 0. They are kept and have no effect on revenue.
 
 ## Key findings
 
