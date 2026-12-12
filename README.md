@@ -75,9 +75,10 @@ erDiagram
 
 ## Key findings
 
-- **Delivery vs. reviews:** FILL IN Q2 RESULT
-- **Payment methods:** FILL IN Q3 RESULT
-- **Customer retention:** FILL IN Q4 RESULT
+- **Monthly revenue:** Revenue grew from about 120k (Jan 2017) to a peak of about 1.0M in Nov 2017 (+52% vs. Oct, coinciding with Black Friday), then stayed between about 850k and 990k per month through Aug 2018. Revenue excludes cancelled and unavailable orders and counts item prices only (no freight).
+- **Delivery vs. reviews:** Orders delivered on time or early average 4.29 stars. Orders 1 to 7 days late average 2.72, and orders 8 or more days late average 1.70. About 6.7% of delivered orders arrived late. This is an association, not proof of causation.
+- **Payment methods:** Credit cards account for 78.3% of payment value, followed by boleto (bank slip) at 17.9%. Vouchers (2.4%) and debit cards (1.4%) are minor.
+- **Customer retention:** 96.9% of customers (93,099 of 96,096) ordered only once. Only 3.1% made a repeat purchase within the dataset's two-year window.
 
 ## Project structure
 
